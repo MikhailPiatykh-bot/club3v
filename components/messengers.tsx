@@ -19,21 +19,34 @@ export function MessengerLinks({ channel = false, className = "", compact = fals
     : [
         { href: site.whatsapp, label: "WhatsApp", goal: "whatsapp_click", mark: "WA" },
         { href: site.telegram, label: "Telegram", goal: "telegram_click", mark: "TG" },
-        site.max ? { href: site.max, label: "MAX", goal: "max_click", mark: "MAX" } : null,
+        { href: site.max, label: "MAX", goal: "max_click", mark: "MAX" },
       ];
 
   return (
     <div className={`flex items-center gap-2 ${className}`}>
-      {items.filter(Boolean).map((item) =>
-        item ? (
-          <TrackLink key={item.goal + item.href} href={item.href} goal={item.goal} target="_blank" rel="noopener noreferrer" className={buttonClass} aria-label={item.label} title={item.label}>
+      {items.filter(Boolean).map((item) => {
+        if (!item) return null;
+        const icon = (
+          <>
             {item.mark === "WA" ? <WhatsappIcon className="h-5 w-5 text-[#25D366]" /> : null}
             {item.mark === "TG" ? <TelegramIcon className="h-5 w-5 text-[#2AABEE]" /> : null}
             {item.mark === "MAX" ? <MaxIcon className="h-5 w-5" /> : null}
             {item.mark === "VK" ? <span className="text-[11px] font-black">VK</span> : null}
+          </>
+        );
+        if (!item.href) {
+          return (
+            <span key={item.goal} className={buttonClass} aria-label={item.label} title={item.label}>
+              {icon}
+            </span>
+          );
+        }
+        return (
+          <TrackLink key={item.goal + item.href} href={item.href} goal={item.goal} target="_blank" rel="noopener noreferrer" className={buttonClass} aria-label={item.label} title={item.label}>
+            {icon}
           </TrackLink>
-        ) : null,
-      )}
+        );
+      })}
     </div>
   );
 }
@@ -123,7 +136,7 @@ export function HeaderSocial() {
       <div className="flex items-center gap-2">
         <HeaderRule />
         <SocialGroup lines={["Написать", "нам"]}>
-          <MessengerLinks compact className="gap-1.5 [&_a]:h-10 [&_a]:w-10" />
+          <MessengerLinks compact className="gap-1.5 [&_a]:h-10 [&_a]:w-10 [&_span]:h-10 [&_span]:w-10" />
         </SocialGroup>
       </div>
       <div className="flex items-center gap-2">
