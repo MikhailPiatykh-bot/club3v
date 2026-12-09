@@ -3,41 +3,65 @@
   "draft": true,
   "items": [
     {
-      "id": "training",
-      "title": "Тренировка",
-      "caption": "Как проходит занятие у младших",
+      "id": "group3",
+      "title": "Тренировки малышей 3+",
+      "caption": "Занятие группы 3+ в зале",
+      "duration": "0:47",
+      "src": "/video/group3-training.mp4",
+      "poster": "/video/group3-training.jpg"
+    },
+    {
+      "id": "acro-training",
+      "title": "Тренировки по акробатике",
+      "caption": "Занятие по акробатике в зале",
       "duration": null,
       "src": "",
       "poster": null
     },
     {
-      "id": "attestation",
-      "title": "Аттестация",
-      "caption": "Как выглядит переход по ступеням",
+      "id": "wushu-training",
+      "title": "Тренировки по ушу",
+      "caption": "Занятие по ушу в зале",
       "duration": null,
       "src": "",
       "poster": null
     },
     {
-      "id": "tournament",
-      "title": "Турнир",
-      "caption": "Выезд на соревнования",
+      "id": "break-training",
+      "title": "Тренировки по брейкдансу",
+      "caption": "Занятие по брейкдансу в зале",
+      "duration": "0:59",
+      "src": "/video/break-training.mp4",
+      "poster": "/video/break-training.jpg"
+    },
+    {
+      "id": "acro-tournaments",
+      "title": "Турниры по акробатике",
+      "caption": "Выезд на турнир по акробатике",
+      "duration": "0:35",
+      "src": "/video/acro-tournaments.mp4",
+      "poster": "/video/acro-tournaments.jpg"
+    },
+    {
+      "id": "wushu-tournaments",
+      "title": "Турниры по ушу",
+      "caption": "Выезд на турнир по ушу",
       "duration": null,
       "src": "",
       "poster": null
     },
     {
-      "id": "camp",
-      "title": "Сборы",
-      "caption": "Лагерь и выездная смена",
+      "id": "summer-camp",
+      "title": "Летние сборы",
+      "caption": "Летняя выездная смена",
       "duration": null,
       "src": "",
       "poster": null
     },
     {
-      "id": "acro",
-      "title": "Акробатика",
-      "caption": "Занятие по акробатике",
+      "id": "winter-camp",
+      "title": "Зимние сборы",
+      "caption": "Зимняя выездная смена",
       "duration": null,
       "src": "",
       "poster": null
