@@ -67,7 +67,7 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.equal(prices.friend.title, "Приведи друга");
   assert.equal(prices.friend.percent, 50);
   assert.equal(prices.friend.note.includes("не указываем"), false);
-  assert.equal(prices.group3Note, "Цену группы 3+ клуб ещё назовёт.");
+  assert.equal(prices.group3, 5000);
   assert.equal(offer.mainCondition, "При посещении 8 занятий в первый месяц, для новых учеников.");
   assert.equal(offer.bullets[2], "Вернём деньги за первый месяц, если не подойдёт (по условиям гарантии)");
   assert.equal(

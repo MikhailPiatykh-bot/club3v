@@ -388,10 +388,10 @@ export function HomeView() {
               </p>
             </article>
             <article className="rounded-card border-[3px] border-ink bg-white p-6 shadow-card">
-              <h3 className="font-display text-2xl font-black">Взрослым и брейкданс</h3>
+              <h3 className="font-display text-2xl font-black">Группа 3+, взрослым и брейкданс</h3>
+              <p className="mt-2 font-extrabold">Группа 3+: {formatRub(prices.group3)} в месяц</p>
               <p className="mt-2 font-extrabold">Айкидо и ушу для взрослых: {formatRub(prices.adults)} в месяц</p>
               <p className="mt-2 font-extrabold">Брейкданс: {formatRub(prices.breakdance)} в месяц</p>
-              <p className="mt-3">{prices.group3Note}</p>
             </article>
           </div>
           <h3 className="mt-10 font-display text-3xl font-black">Расписание</h3>
