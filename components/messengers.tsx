@@ -87,10 +87,12 @@ function HeaderRule() {
 const channelLinks = [
   { href: site.channels.max, label: "Канал в MAX", goal: "max_channel_click", mark: "MAX" },
   { href: site.channels.telegram, label: "Канал в Telegram", goal: "telegram_channel_click", mark: "TG" },
+  { href: site.channels.vk, label: "ВКонтакте", goal: "vk_click", mark: "VK" },
 ] as const;
 
-function ChannelIcon({ mark }: { mark: "MAX" | "TG" }) {
+function ChannelIcon({ mark }: { mark: "MAX" | "TG" | "VK" }) {
   if (mark === "MAX") return <MaxIcon className="h-5 w-5" />;
+  if (mark === "VK") return <span className="text-[11px] font-black leading-none">VK</span>;
   return <TelegramIcon className="h-5 w-5 text-[#2AABEE]" />;
 }
 
