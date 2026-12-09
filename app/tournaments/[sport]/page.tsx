@@ -37,10 +37,12 @@ export default async function TournamentPage({ params }: { params: Promise<{ spo
   if (!page) notFound();
 
   const items = events.filter((item) => item.type === "tournament" && item.direction === sport && !item.stale);
-  const photos = sport === "acrobatics" ? eventsDoc.acrobaticsPast : [];
-  const past = eventsDoc.competitionCaptions.filter((caption) =>
-    sport === "acrobatics" ? /акробат|acro|акро-/i.test(caption) : /ушу|беларус/i.test(caption),
-  );
+  const fromCompetitions = eventsDoc.competitionPhotos.filter((photo) => photo.sport === sport);
+  const photos = sport === "acrobatics" ? [...fromCompetitions, ...eventsDoc.acrobaticsPast] : fromCompetitions;
+  const past = eventsDoc.competitionCaptions.filter((caption) => {
+    const matches = sport === "acrobatics" ? /акробат|acro|акро-/i.test(caption) : /ушу|беларус/i.test(caption);
+    return matches && !fromCompetitions.some((photo) => photo.caption === caption);
+  });
 
   return (
     <>

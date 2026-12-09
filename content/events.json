@@ -13,6 +13,19 @@
     "Август 2023, мастер-класс 2-кратного чемпиона мира по акробатике Н. П. Супрунова",
     "Universal acro cup 2023"
   ],
+  "competitionPhotos": [
+    { "src": "/competitions/belarus-2018.jpg", "alt": "Международный турнир в Беларуси, 2018", "caption": "Международный турнир в Беларуси, 2018", "sport": "wushu", "width": 1280, "height": 960 },
+    { "src": "/competitions/belarus-2019.jpg", "alt": "Международный турнир в Беларуси, 2019", "caption": "Международный турнир в Беларуси, 2019", "sport": "wushu", "width": 1600, "height": 1200 },
+    { "src": "/competitions/wushu-team-2022.jpg", "alt": "Сборная клуба по ушу, 2022–2023", "caption": "Сборная клуба по ушу, 2022–2023", "sport": "wushu", "width": 1600, "height": 1200 },
+    { "src": "/competitions/zvezdopad-2022.jpg", "alt": "Лауреаты 1 степени на новогоднем «Звездопаде талантов», декабрь 2022", "caption": "Лауреаты 1 степени на новогоднем «Звездопаде талантов», декабрь 2022", "sport": null, "width": 1200, "height": 1600 },
+    { "src": "/competitions/junior-acro-grand-prix.jpg", "alt": "Junior acro Grand Prix", "caption": "Junior acro Grand Prix", "sport": "acrobatics", "width": 1600, "height": 1066 },
+    { "src": "/competitions/atmosphere-acro-3.jpg", "alt": "«Атмосфера акро-3»", "caption": "«Атмосфера акро-3»", "sport": "acrobatics", "width": 1200, "height": 1600 },
+    { "src": "/competitions/golden-five.jpg", "alt": "Закрытие фестиваля «Золотая пятёрка»", "caption": "Закрытие фестиваля «Золотая пятёрка»", "sport": null, "width": 1600, "height": 1066 },
+    { "src": "/competitions/kai-gerda.jpg", "alt": "Новогодний турнир «Кай и Герда», Санкт-Петербург", "caption": "Новогодний турнир «Кай и Герда», Санкт-Петербург", "sport": null, "width": 1200, "height": 1600 },
+    { "src": "/competitions/fitness-deti.jpg", "alt": "Открытый турнир по спортивной акробатике «фитнес-дети»", "caption": "Открытый турнир по спортивной акробатике «фитнес-дети»", "sport": "acrobatics", "width": 1600, "height": 1200 },
+    { "src": "/competitions/suprunov-2023.jpg", "alt": "Август 2023, мастер-класс 2-кратного чемпиона мира по акробатике Н. П. Супрунова", "caption": "Август 2023, мастер-класс 2-кратного чемпиона мира по акробатике Н. П. Супрунова", "sport": "acrobatics", "width": 1600, "height": 1200 },
+    { "src": "/competitions/universal-acro-cup-2023.jpg", "alt": "Universal acro cup 2023", "caption": "Universal acro cup 2023", "sport": "acrobatics", "width": 1200, "height": 1600 }
+  ],
   "acrobaticsPast": [
     { "src": "/tournaments/acro/zvezdopad.jpg", "alt": "Группа акробатики на новогоднем «Звездопаде талантов» с дипломом и кубком", "caption": "Новогодний «Звездопад талантов»", "width": 1200, "height": 1600 },
     { "src": "/tournaments/acro/acro-cup-autumn.jpg", "alt": "Группа акробатики с грамотами и медалями Acro Cup Autumn", "caption": "Acro Cup Autumn", "width": 960, "height": 1280 },

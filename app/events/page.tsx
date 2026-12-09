@@ -33,7 +33,7 @@ export default function EventsPage() {
           </ul>
         </div>
       </header>
-      <EventsBoard items={eventsDoc.items} captions={eventsDoc.competitionCaptions} lead={eventsDoc.competitionsLead} certification={eventsDoc.certificationVisible} />
+      <EventsBoard items={eventsDoc.items} photos={eventsDoc.competitionPhotos} lead={eventsDoc.competitionsLead} certification={eventsDoc.certificationVisible} />
     </>
   );
 }

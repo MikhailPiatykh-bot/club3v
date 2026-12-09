@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useMemo, useState } from "react";
 import { TrackLink } from "@/components/track-link";
 import { reachGoal } from "@/lib/analytics";
@@ -24,14 +25,22 @@ type Item = {
   startDate: string | null;
 };
 
+type PastPhoto = {
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
+};
+
 export function EventsBoard({
   items,
-  captions,
+  photos,
   lead,
   certification,
 }: {
   items: Item[];
-  captions: string[];
+  photos: PastPhoto[];
   lead: string;
   certification: boolean;
 }) {
@@ -95,13 +104,14 @@ export function EventsBoard({
           </li>
         ))}
       </ul>
-      <section id="competitions" className="mt-12">
+      <section id="competitions" className="mt-12 scroll-mt-24">
         <h2 className="font-display text-3xl font-black">Как это было</h2>
         <p className="mt-3 max-w-3xl">{lead}</p>
-        <ul className="mt-4 grid gap-2">
-          {captions.map((caption) => (
-            <li key={caption} className="rounded-card border-[3px] border-ink bg-cream p-3">
-              {caption}
+        <ul className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3">
+          {photos.map((photo) => (
+            <li key={photo.src} className="overflow-hidden rounded-card border-[3px] border-ink bg-cream shadow-card-sm">
+              <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} className="h-auto w-full" />
+              <p className="p-3 text-sm font-bold">{photo.caption}</p>
             </li>
           ))}
         </ul>
