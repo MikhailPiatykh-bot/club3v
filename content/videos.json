@@ -30,9 +30,9 @@
       "id": "break-training",
       "title": "Тренировки по брейкдансу",
       "caption": "Занятие по брейкдансу в зале",
-      "duration": null,
-      "src": "",
-      "poster": null
+      "duration": "0:59",
+      "src": "/video/break-training.mp4",
+      "poster": "/video/break-training.jpg"
     },
     {
       "id": "acro-tournaments",
