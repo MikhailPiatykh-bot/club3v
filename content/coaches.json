@@ -55,9 +55,9 @@
       "direction": "wushu",
       "name": "Виктория Сергеевна",
       "title": "Тренер по ушу",
-      "photo": "/photos/coach-wushu.jpg",
-      "width": 960,
-      "height": 1280,
+      "photo": "/photos/coach-nesterova.jpg",
+      "width": 460,
+      "height": 576,
       "groupIds": ["wushu-jr", "wushu-md"],
       "days": "пн, ср, пт, вс",
       "time": "по группам"
