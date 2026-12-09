@@ -66,6 +66,11 @@ export function DirectionView({ direction }: { direction: DirectionId }) {
         <p className="mt-3 text-sm">
           {scheduleDoc.note} Зал: {site.address.street}.
         </p>
+        {direction === "breakdance" ? (
+          <p className="mt-2 font-extrabold">
+            {scheduleDoc.breakdanceNote} Занятие 1 час или 2 часа.
+          </p>
+        ) : null}
         <div className="mt-5">
           <ScheduleList rows={scheduleRows(scheduleKey[direction])} />
         </div>

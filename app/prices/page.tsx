@@ -30,7 +30,7 @@ export default function PricesPage() {
       <section className="mx-auto w-full max-w-6xl px-4 py-10">
         <PriceCards />
         <div className="mt-8 max-w-2xl space-y-3 text-sm leading-relaxed text-ink-soft">
-          <p>Число занятий в неделю смотрите в расписании группы. Пока дни уточняются, администратор называет их при записи.</p>
+          <p>Брейкданс — по средам. Занятие 1 час или 2 часа: 16:00–17:00 начинающие и дети, 17:00–18:00 и 18:00–19:00 продолжающие.</p>
           <p>
             Разовое занятие брейкданса: 1 час — {formatRub(prices.breakdance.dropInHour)}, 2 часа — {formatRub(prices.breakdance.dropInTwoHour)}.
           </p>

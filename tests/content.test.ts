@@ -157,6 +157,10 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.match(directions.wushu.lead, /восточных единоборств/);
   assert.match(directions.acrobatics.lead, /грации, силы и координации/);
   assert.match(directions.breakdance.lead, /Олимпийских игр/);
+  assert.match(directions.breakdance.lead, /1 час или 2 часа/);
+  assert.match(directions.breakdance.lead, /2 300 ₽/);
+  const breakGroup = readJson("../content/groups.json").items.find((item: { id: string }) => item.id === "breakdance");
+  assert.equal(breakGroup.duration, "1 час или 2 часа");
   assert.equal(directions.breakdance.lead.includes("подтвердит"), false);
   assert.equal(directions.wushu.club.length, 7);
   assert.equal(directions.acrobatics.club.length, 5);

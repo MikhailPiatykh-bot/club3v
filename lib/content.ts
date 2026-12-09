@@ -145,6 +145,8 @@ export function coachById(id: string) {
 
 export function groupDetails(group: Group) {
   if (group.duration && group.size) return `${group.duration} · ${group.size}`;
+  if (group.duration) return group.duration;
+  if (group.size) return group.size;
   return "Длительность занятия и размер группы уточняются";
 }
 
