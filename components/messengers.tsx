@@ -6,14 +6,27 @@ import { site } from "@/lib/content";
 const iconClass =
   "grid h-11 w-11 place-items-center rounded-full border-[2.5px] border-ink bg-white text-ink shadow-icon";
 
-export function MessengerLinks({ channel = false, className = "", compact = false }: { channel?: boolean; className?: string; compact?: boolean }) {
-  const buttonClass = compact
-    ? "grid h-10 w-10 place-items-center rounded-full border-[2.5px] border-ink bg-white text-ink shadow-icon"
-    : iconClass;
+export function MessengerLinks({
+  channel = false,
+  className = "",
+  compact = false,
+  large = false,
+}: {
+  channel?: boolean;
+  className?: string;
+  compact?: boolean;
+  large?: boolean;
+}) {
+  const buttonClass = large
+    ? "grid h-16 w-16 place-items-center rounded-full border-[3px] border-ink bg-white text-ink shadow-icon"
+    : compact
+      ? "grid h-10 w-10 place-items-center rounded-full border-[2.5px] border-ink bg-white text-ink shadow-icon"
+      : iconClass;
+  const glyph = large ? "h-8 w-8" : "h-5 w-5";
   const items = channel
     ? [
-        site.channels.telegram ? { href: site.channels.telegram, label: "Канал в Telegram", goal: "telegram_channel_click", mark: "TG" } : null,
         site.channels.max ? { href: site.channels.max, label: "Канал в MAX", goal: "max_channel_click", mark: "MAX" } : null,
+        { href: site.channels.telegram || site.telegram, label: "Канал в Telegram", goal: "telegram_channel_click", mark: "TG" },
         site.channels.vk ? { href: site.channels.vk, label: "ВКонтакте", goal: "vk_click", mark: "VK" } : null,
       ]
     : [
@@ -23,15 +36,15 @@ export function MessengerLinks({ channel = false, className = "", compact = fals
       ];
 
   return (
-    <div className={`flex items-center gap-2 ${className}`}>
+    <div className={`flex items-center ${large ? "gap-4" : "gap-2"} ${className}`}>
       {items.filter(Boolean).map((item) => {
         if (!item) return null;
         const icon = (
           <>
-            {item.mark === "WA" ? <WhatsappIcon className="h-5 w-5 text-[#25D366]" /> : null}
-            {item.mark === "TG" ? <TelegramIcon className="h-5 w-5 text-[#2AABEE]" /> : null}
-            {item.mark === "MAX" ? <MaxIcon className="h-5 w-5" /> : null}
-            {item.mark === "VK" ? <span className="text-[11px] font-black">VK</span> : null}
+            {item.mark === "WA" ? <WhatsappIcon className={`${glyph} text-[#25D366]`} /> : null}
+            {item.mark === "TG" ? <TelegramIcon className={`${glyph} text-[#2AABEE]`} /> : null}
+            {item.mark === "MAX" ? <MaxIcon className={glyph} /> : null}
+            {item.mark === "VK" ? <span className={large ? "text-lg font-black" : "text-[11px] font-black"}>VK</span> : null}
           </>
         );
         if (!item.href) {
