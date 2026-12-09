@@ -125,6 +125,10 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.equal(breakVideo?.src, "/video/break-training.mp4");
   assert.equal(breakVideo?.poster, "/video/break-training.jpg");
   assert.equal(breakVideo?.duration, "0:59");
+  const acroTournaments = videos.items.find((item: { id: string }) => item.id === "acro-tournaments");
+  assert.equal(acroTournaments?.src, "/video/acro-tournaments.mp4");
+  assert.equal(acroTournaments?.poster, "/video/acro-tournaments.jpg");
+  assert.equal(acroTournaments?.duration, "0:35");
   assert.equal(reviews.yandex.score, 5);
   assert.equal(reviews.yandex.scoreLabel, "5,0");
   assert.equal(reviews.yandex.ratingCount, 70);

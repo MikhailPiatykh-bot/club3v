@@ -38,9 +38,9 @@
       "id": "acro-tournaments",
       "title": "Турниры по акробатике",
       "caption": "Выезд на турнир по акробатике",
-      "duration": null,
-      "src": "",
-      "poster": null
+      "duration": "0:35",
+      "src": "/video/acro-tournaments.mp4",
+      "poster": "/video/acro-tournaments.jpg"
     },
     {
       "id": "wushu-tournaments",
