@@ -74,7 +74,7 @@ export default function ContactsPage() {
           </div>
         </div>
         <div className="grid gap-6">
-          <MapEmbed widgetUrl={site.mapWidgetUrl} mapsUrl={site.mapsUrl} />
+          <MapEmbed mapsUrl={site.mapsUrl} />
           <div id="zapis" className="rounded-3xl border border-line bg-card p-5">
             <LeadForm contacts={contacts} thankYou={site.thankYou} placement="contacts" />
           </div>

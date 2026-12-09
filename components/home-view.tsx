@@ -532,7 +532,7 @@ export function HomeView() {
             ))}
           </ul>
         </div>
-        <MapEmbed widgetUrl={site.mapWidgetUrl} mapsUrl={site.mapsUrl} />
+        <MapEmbed mapsUrl={site.mapsUrl} />
       </section>
 
       <section aria-label="Идёт набор" className="mx-auto max-w-wrap px-10 pb-16 pt-4 max-md:px-[18px]">
