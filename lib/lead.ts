@@ -69,7 +69,7 @@ const messengerLabel: Record<Messenger, string> = {
 const kindLabel: Record<LeadKind, string> = {
   enroll: "запись",
   waitlist: "лист ожидания",
-  camp: "лагерь",
+  camp: "спортивные сборы",
   china: "сборы в Китае",
   rent: "аренда",
   coach: "запись к тренеру",

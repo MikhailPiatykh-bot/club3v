@@ -190,4 +190,13 @@ test("camp gatherings link points at the LetoLegend VK group", () => {
   const page = readFileSync(new URL("../app/sbory/page.tsx", import.meta.url), "utf8");
   assert.match(page, /camps\.vkLabel/);
   assert.equal(page.includes("Группа лагеря"), false);
+  assert.equal(camps.title, "Детские спортивные сборы");
+  const hits: string[] = [];
+  for (const dir of ["content", "app", "components", "lib"].map((name) => join(root, name))) {
+    for (const file of filesIn(dir)) {
+      if (!/\.(json|ts|tsx|css|md)$/.test(file)) continue;
+      if (readFileSync(file, "utf8").toLowerCase().includes("лагер")) hits.push(file);
+    }
+  }
+  assert.deepEqual(hits, []);
 });

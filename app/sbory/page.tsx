@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Сборы",
-  description: "Детские спортивные сборы и лагерь Vazuza sports camp клуба Veni Vidi Vici. Берег Вазузского водохранилища, дети с 6 до 16 лет.",
+  description: "Детские спортивные сборы Vazuza sports camp клуба Veni Vidi Vici. Берег Вазузского водохранилища, дети с 6 до 16 лет.",
   path: "/sbory",
 });
 
@@ -24,7 +24,7 @@ export default function SboryPage() {
               </p>
               <p className="mt-3 font-extrabold">Запись на ближайшие смены открыта. Даты и стоимость — на афише.</p>
               <SignupButton kind="camp" audience="child" placement="camp" className="mt-6 inline-flex h-14 items-center rounded-btn border-[2.5px] border-ink bg-orange px-5 font-black text-ink shadow-btn-main">
-                Записаться в лагерь
+                Записаться на спортивные сборы
               </SignupButton>
             </div>
             {camps.photos[0] ? (

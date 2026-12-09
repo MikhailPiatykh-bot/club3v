@@ -75,7 +75,7 @@ export function LeadForm({
 
   const childFlow = (kind === "enroll" || kind === "coach" || kind === "camp") && who === "child";
   const title =
-    kind === "waitlist" ? "Лист ожидания" : kind === "rent" ? "Заявка на аренду" : kind === "china" ? "Запись на сборы" : kind === "camp" ? "Запись в лагерь" : coachName ? "Запись к тренеру" : "Записаться";
+    kind === "waitlist" ? "Лист ожидания" : kind === "rent" ? "Заявка на аренду" : kind === "china" ? "Запись на сборы" : kind === "camp" ? "Запись на спортивные сборы" : coachName ? "Запись к тренеру" : "Записаться";
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();

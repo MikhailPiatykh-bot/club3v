@@ -43,7 +43,7 @@ export default function ClubHistoryPage() {
                   ))}
                 </p>
               ) : null}
-              {chapter.title === "Лагеря и Китай" ? (
+              {chapter.title === "Спортивные сборы и Китай" ? (
                 <p className="mt-3 flex flex-wrap gap-3">
                   <Link href="/sbory" className="inline-flex min-h-11 items-center font-black text-blue underline">
                     Сборы
