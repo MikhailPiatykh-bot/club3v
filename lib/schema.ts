@@ -45,7 +45,7 @@ export function businessJsonLd() {
       "@type": "Offer",
       price: String(prices.subscription),
       priceCurrency: "RUB",
-      description: `Абонемент на месяц. Группа 3+: ${formatRub(prices.group3)} в месяц. Многодетным скидка ${prices.largeFamilyDiscountPercent}%, ${formatRub(family)}. На второго ребёнка скидка ${prices.secondChildDiscountPercent}%, ${formatRub(secondChild)}. Приведи друга: скидка ${prices.friend.percent}% на месячный абонемент. Айкидо, ушу для взрослых и брейкданс: ${formatRub(prices.adults)} в месяц.`,
+      description: `Абонемент на месяц. Группа 3+: ${formatRub(prices.group3)} в месяц. Многодетным скидка ${prices.largeFamilyDiscountPercent}%, ${formatRub(family)}. На второго ребёнка скидка ${prices.secondChildDiscountPercent}%, ${formatRub(secondChild)}. Приведи друга: скидка ${prices.friend.percent}% на месячный абонемент. Айкидо и ушу для взрослых: ${formatRub(prices.adults)} в месяц. Брейкданс: 4 занятия по 1 часу ${formatRub(prices.breakdance.monthHour)}, 4 занятия по 2 часа ${formatRub(prices.breakdance.monthTwoHour)}, разовое ${formatRub(prices.breakdance.dropInHour)} за час и ${formatRub(prices.breakdance.dropInTwoHour)} за 2 часа.`,
     },
     areaServed: "Москва",
     aggregateRating: {

@@ -26,6 +26,7 @@ export default function SchedulePage() {
           <Breadcrumbs items={[{ name: "Главная", path: "/" }, { name: "Расписание", path: "/schedule" }]} />
           <h1 className="mt-4 font-display text-h1 font-black">Расписание</h1>
           <p className="mt-3 max-w-2xl">{scheduleDoc.note}</p>
+          <p className="mt-3 max-w-2xl font-extrabold">{scheduleDoc.breakdanceNote}</p>
           <p className="mt-3 inline-flex max-w-full flex-wrap items-center gap-x-2 rounded-pill border-[3px] border-ink bg-cream px-4 py-2 font-extrabold shadow-rate">
             {site.address.street}
             <span className="font-bold text-ink-soft">

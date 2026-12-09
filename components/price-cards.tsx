@@ -2,6 +2,18 @@ import Link from "next/link";
 import { offer, prices } from "@/lib/content";
 import { formatRub, largeFamilyPrice } from "@/lib/money";
 
+export function BreakdancePrices() {
+  return (
+    <>
+      <p className="mt-2 font-extrabold">Брейкданс, 4 занятия по 1 часу: {formatRub(prices.breakdance.monthHour)}</p>
+      <p className="mt-2 font-extrabold">Брейкданс, 4 занятия по 2 часа: {formatRub(prices.breakdance.monthTwoHour)}</p>
+      <p className="mt-2 font-extrabold">Брейкданс, разовое 1 час: {formatRub(prices.breakdance.dropInHour)}</p>
+      <p className="mt-2 font-extrabold">Брейкданс, разовое 2 часа: {formatRub(prices.breakdance.dropInTwoHour)}</p>
+      <p className="mt-2">Можно на 2 часа.</p>
+    </>
+  );
+}
+
 export function PriceCards() {
   const family = largeFamilyPrice(prices.subscription, prices.largeFamilyDiscountPercent);
   const secondChild = largeFamilyPrice(prices.subscription, prices.secondChildDiscountPercent);
@@ -29,7 +41,7 @@ export function PriceCards() {
         <h3 className="font-display text-2xl font-black">Группа 3+, взрослым и брейкданс</h3>
         <p className="mt-3 font-extrabold">Группа 3+: {formatRub(prices.group3)} в месяц</p>
         <p className="mt-2 font-extrabold">Айкидо и ушу для взрослых: {formatRub(prices.adults)} в месяц</p>
-        <p className="mt-2 font-extrabold">Брейкданс: {formatRub(prices.breakdance)} в месяц</p>
+        <BreakdancePrices />
       </article>
     </div>
   );

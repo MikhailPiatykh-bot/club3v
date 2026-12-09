@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ChampionCards } from "@/components/champion-cards";
 import { FaqList } from "@/components/faq-list";
 import { MapEmbed } from "@/components/map-embed";
+import { BreakdancePrices } from "@/components/price-cards";
 import { ContactSocial, MessengerLinks } from "@/components/messengers";
 import { Quiz } from "@/components/quiz";
 import { ReviewsRail } from "@/components/reviews-rail";
@@ -391,7 +392,7 @@ export function HomeView() {
               <h3 className="font-display text-2xl font-black">Группа 3+, взрослым и брейкданс</h3>
               <p className="mt-2 font-extrabold">Группа 3+: {formatRub(prices.group3)} в месяц</p>
               <p className="mt-2 font-extrabold">Айкидо и ушу для взрослых: {formatRub(prices.adults)} в месяц</p>
-              <p className="mt-2 font-extrabold">Брейкданс: {formatRub(prices.breakdance)} в месяц</p>
+              <BreakdancePrices />
             </article>
           </div>
           <h3 className="mt-10 font-display text-3xl font-black">Расписание</h3>
@@ -404,6 +405,7 @@ export function HomeView() {
               sizes="(max-width: 760px) 100vw, 1080px"
               className="mx-auto h-auto w-full max-w-[1080px]"
             />
+            <p className="mt-4 max-w-3xl font-extrabold">{scheduleDoc.breakdanceNote}</p>
             <Link href="/schedule" className="mt-4 inline-flex min-h-11 items-center font-black text-blue underline">
               Всё расписание
             </Link>

@@ -328,6 +328,7 @@ function SessionCard({ session }: { session: GridSession }) {
         {session.ages} · {audience}
       </p>
       {session.coachName ? <p className="text-xs font-bold">Тренер: {session.coachName}</p> : null}
+      {session.note ? <p className="text-xs font-bold">{session.note}</p> : null}
       {session.recruiting ? <p className="recruit-blink mt-1 w-fit rounded-pill border-2 border-ink px-2 py-0.5 text-[11px] font-black">Идёт набор</p> : null}
       <SignupButton
         placement="schedule"

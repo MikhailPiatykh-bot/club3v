@@ -62,7 +62,10 @@ test("prices, contacts and required blocks match the brief", () => {
   const reviews = readJson("../content/reviews.json");
   const districts = readJson("../content/districts.json");
   assert.equal(prices.subscription, 9000);
-  assert.equal(prices.breakdance, 8000);
+  assert.equal(prices.breakdance.monthHour, 8000);
+  assert.equal(prices.breakdance.monthTwoHour, 9000);
+  assert.equal(prices.breakdance.dropInHour, 2300);
+  assert.equal(prices.breakdance.dropInTwoHour, 3000);
   assert.equal(prices.adults, 8000);
   assert.equal(prices.friend.title, "Приведи друга");
   assert.equal(prices.friend.percent, 50);
