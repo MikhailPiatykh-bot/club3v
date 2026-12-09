@@ -45,8 +45,8 @@ test("confirmed groups fill the week and Saturday stays closed", () => {
 
   const breaking = placed.filter((row) => row.groupId === "breakdance");
   assert.deepEqual(
-    breaking.map((row) => `${row.dayId} ${row.time}`),
-    ["wed 16:00–17:00", "wed 17:00–18:00", "wed 18:00–19:00"],
+    breaking.map((row) => `${row.dayId} ${row.time} ${row.name} ${row.ages}`),
+    ["wed 16:00–17:00 Начинающие дети", "wed 17:00–18:00 Продолжающие можно 2 часа", "wed 18:00–19:00 Продолжающие можно 2 часа"],
   );
 
   const wushuJunior = placed.filter((row) => row.lessonId === "wushu-jr");

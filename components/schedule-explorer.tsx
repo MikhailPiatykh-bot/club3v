@@ -324,9 +324,7 @@ function SessionCard({ session }: { session: GridSession }) {
       <p className={`text-[11px] font-extrabold uppercase tracking-[0.08em] ${colors.label}`}>{session.direction}</p>
       <p className="font-display text-sm font-black leading-tight">{session.time}</p>
       <p className="text-sm font-extrabold leading-snug">{session.name}</p>
-      <p className="text-xs font-extrabold">
-        {session.ages} · {audience}
-      </p>
+      <p className="text-xs font-extrabold">{session.ages.toLowerCase() === audience ? session.ages : `${session.ages} · ${audience}`}</p>
       {session.coachName ? <p className="text-xs font-bold">Тренер: {session.coachName}</p> : null}
       {session.recruiting ? <p className="recruit-blink mt-1 w-fit rounded-pill border-2 border-ink px-2 py-0.5 text-[11px] font-black">Идёт набор</p> : null}
       <SignupButton
