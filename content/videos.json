@@ -3,6 +3,14 @@
   "draft": true,
   "items": [
     {
+      "id": "group3",
+      "title": "Тренировки малышей 3+",
+      "caption": "Занятие группы 3+ в зале",
+      "duration": "0:47",
+      "src": "/video/group3-training.mp4",
+      "poster": "/video/group3-training.jpg"
+    },
+    {
       "id": "acro-training",
       "title": "Тренировки по акробатике",
       "caption": "Занятие по акробатике в зале",
