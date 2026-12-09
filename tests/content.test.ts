@@ -106,10 +106,18 @@ test("prices, contacts and required blocks match the brief", () => {
     ],
   );
   assert.ok(faq.items.length >= 8);
-  assert.ok(videos.items.length >= 4 && videos.items.length <= 6);
-  const group3Video = videos.items.find((item: { id: string }) => item.id === "group3");
-  assert.equal(group3Video?.title, "Тренировка малышей 3+");
-  assert.equal(group3Video?.src, "/video/group3-training.mp4");
+  assert.deepEqual(
+    videos.items.map((item: { title: string }) => item.title),
+    [
+      "Тренировки по акробатике",
+      "Тренировки по ушу",
+      "Тренировки по брейкдансу",
+      "Турниры по акробатике",
+      "Турниры по ушу",
+      "Летние сборы",
+      "Зимние сборы",
+    ],
+  );
   assert.equal(reviews.yandex.score, 5);
   assert.equal(reviews.yandex.scoreLabel, "5,0");
   assert.equal(reviews.yandex.ratingCount, 70);
