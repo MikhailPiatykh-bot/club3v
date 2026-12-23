@@ -334,7 +334,14 @@ export function HomeView() {
             <article key={coach.id} className="overflow-hidden rounded-card border-[3px] border-ink bg-white shadow-card">
               <div className="relative aspect-[4/5] bg-ink">
                 {coach.photo ? (
-                  <Image src={coach.photo} alt={coach.name} fill sizes="(min-width: 1280px) 25vw, (min-width: 640px) 28rem, 100vw" className="object-cover object-[center_18%]" />
+                  <Image
+                    src={coach.photo}
+                    alt={coach.name}
+                    fill
+                    unoptimized
+                    sizes="(min-width: 1280px) 640px, (min-width: 640px) 90vw, 200vw"
+                    className="object-cover object-[center_18%]"
+                  />
                 ) : (
                   <div className="grid h-full place-items-center bg-blue text-center font-black text-white">Силуэт · единый фон</div>
                 )}

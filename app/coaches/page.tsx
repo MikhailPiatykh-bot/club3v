@@ -35,6 +35,7 @@ export default function CoachesPage() {
           height={site.founder.height}
           label="Фото основателя"
           className="rounded-3xl"
+          unoptimized
         />
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cinnabar">{site.founder.role}</p>
