@@ -167,6 +167,10 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.equal(wushuTournaments?.src, "/video/wushu-tournaments.mp4");
   assert.equal(wushuTournaments?.poster, "/video/wushu-tournaments.jpg");
   assert.equal(wushuTournaments?.duration, "2:55");
+  const winterCamp = videos.items.find((item: { id: string }) => item.id === "winter-camp");
+  assert.equal(winterCamp?.src, "/video/winter-camp.mp4");
+  assert.equal(winterCamp?.poster, "/video/winter-camp.jpg");
+  assert.equal(winterCamp?.duration, "1:23");
   assert.equal(reviews.yandex.score, 5);
   assert.equal(reviews.yandex.scoreLabel, "5,0");
   assert.equal(reviews.yandex.ratingCount, 70);
