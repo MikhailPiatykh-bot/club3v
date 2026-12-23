@@ -1,3 +1,4 @@
+import { CoachPlaque } from "@/components/coach-plaque";
 import { DraftMark } from "@/components/draft-mark";
 import { PhotoSlot } from "@/components/photo-slot";
 import { SignupButton } from "@/components/signup-button";
@@ -26,6 +27,7 @@ export function CoachCard({ coach }: { coach: Coach }) {
         <p className="mt-2 text-sm text-ink-soft">
           {coach.days}, {coach.time}
         </p>
+        <CoachPlaque about={coach.about} />
         <SignupButton
           placement="coach"
           coachId={coach.id}

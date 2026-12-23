@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ChampionCards } from "@/components/champion-cards";
+import { CoachPlaque } from "@/components/coach-plaque";
 import { FaqList } from "@/components/faq-list";
 import { MapEmbed } from "@/components/map-embed";
 import { BreakdancePrices } from "@/components/price-cards";
@@ -17,7 +18,9 @@ import {
   championsDoc,
   faq,
   coaches,
+  directionLabel,
   directions,
+  groupById,
   lessonPlan,
   motivation,
   offer,
@@ -329,8 +332,10 @@ export function HomeView() {
           <span className="text-pink">полюбить спорт.</span>
         </h2>
         <p className="mt-4 max-w-xl text-ink-2">{coaches.length ? "Тренеры клуба «Veni Vidi Vici»: внимание к каждому ребёнку, посильная нагрузка и интерес к занятиям." : null}</p>
-        <div className="mx-auto mt-8 grid w-full max-w-3xl gap-4 sm:grid-cols-2 xl:max-w-none xl:grid-cols-4">
-          {coaches.filter((coach) => coach.home).map((coach) => (
+        <div className="mx-auto mt-8 grid w-full max-w-3xl items-start gap-4 sm:grid-cols-2 xl:max-w-none xl:grid-cols-4">
+          {coaches.filter((coach) => coach.home).map((coach) => {
+            const groups = coach.groupIds.map((id) => groupById(id)).filter((group) => group !== undefined);
+            return (
             <article key={coach.id} className="overflow-hidden rounded-card border-[3px] border-ink bg-white shadow-card">
               <div className="relative aspect-[4/5] bg-ink">
                 {coach.photo ? (
@@ -342,6 +347,13 @@ export function HomeView() {
               <div className="border-t-[3px] border-ink p-3">
                 <h3 className="font-display text-lg font-extrabold">{coach.name}</h3>
                 {coach.title ? <p className="mt-1 text-sm">{coach.title}</p> : null}
+                <CoachPlaque
+                  about={coach.about}
+                  lines={[
+                    ...groups.map((group) => `${directionLabel(group.direction)} · ${group.name}, ${group.ages}`),
+                    `${coach.days}, ${coach.time}`,
+                  ]}
+                />
                 <SignupButton
                   placement="coach"
                   kind={coach.direction === "wushu-adult" ? "waitlist" : "coach"}
@@ -356,7 +368,8 @@ export function HomeView() {
                 </SignupButton>
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       </section>
 

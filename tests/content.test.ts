@@ -51,6 +51,19 @@ test("schedule and coaches point at real groups", () => {
   for (const coach of coaches.items) {
     for (const groupId of coach.groupIds) assert.equal(ids.has(groupId), true);
   }
+  const home = coaches.items.filter((coach: { home: boolean }) => coach.home);
+  assert.deepEqual(
+    home.map((coach: { name: string }) => coach.name),
+    ["Михаил Александрович", "Ольга Владимировна", "Алексей Юрьевич", "Виктория Сергеевна"],
+  );
+  assert.match(home[0].about, /2015/);
+  assert.match(home[1].about, /акробатик/);
+  assert.match(home[2].about, /брейкданс/);
+  assert.match(home[3].about, /мастер спорта/);
+  assert.equal(
+    coaches.items.filter((coach: { placeholder: boolean }) => coach.placeholder).every((coach: { about: string }) => coach.about === ""),
+    true,
+  );
 });
 
 test("prices, contacts and required blocks match the brief", () => {
