@@ -108,7 +108,30 @@ test("prices, contacts and required blocks match the brief", () => {
       ["Не вытащить из телефона", "В зале телефон не нужен. Ребёнок занят вместе с группой своего возраста."],
     ],
   );
-  assert.ok(faq.items.length >= 8);
+  assert.deepEqual(
+    faq.items.map((item: { question: string }) => item.question),
+    [
+      "Это профессиональный спорт?",
+      "Ребёнку три года — не рано ли заниматься?",
+      "Что взять на первое занятие?",
+      "Можно ли родителям смотреть тренировку?",
+      "Где проходят занятия?",
+      "Как записаться?",
+      "Можно ли ходить и на ушу, и на акробатику?",
+    ],
+  );
+  assert.equal(
+    faq.items.find((item: { id: string }) => item.id === "pro")?.answer,
+    "Нет, у нас любительская секция в формате дополнительного образования. Но если ребёнок показывает высокие результаты, клуб помогает ему выходить на большие спортивные арены.",
+  );
+  assert.equal(
+    faq.items.find((item: { id: string }) => item.id === "where")?.answer,
+    "В одном зале: Москва, Хорошёво-Мнёвники, пр-т Маршала Жукова, 51.",
+  );
+  assert.equal(
+    faq.items.find((item: { id: string }) => item.id === "signup")?.answer.includes("ВКонтакте"),
+    true,
+  );
   assert.deepEqual(
     videos.items.map((item: { title: string }) => item.title),
     [
