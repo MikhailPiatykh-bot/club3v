@@ -62,9 +62,9 @@
       "id": "winter-camp",
       "title": "Зимние сборы",
       "caption": "Зимняя выездная смена",
-      "duration": null,
-      "src": "",
-      "poster": null
+      "duration": "1:23",
+      "src": "/video/winter-camp.mp4",
+      "poster": "/video/winter-camp.jpg"
     }
   ]
 }
