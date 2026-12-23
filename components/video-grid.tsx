@@ -16,8 +16,17 @@ export function VideoGrid({ items }: { items: VideoItem[] }) {
 
   function watch(id: string) {
     setActive(id);
-    const node = document.getElementById(`video-${id}`);
-    if (node instanceof HTMLVideoElement) void node.play().catch(() => undefined);
+    for (const item of items) {
+      const node = document.getElementById(`video-${item.id}`);
+      if (!(node instanceof HTMLVideoElement)) continue;
+      if (item.id === id) {
+        node.muted = false;
+        node.volume = 1;
+        void node.play().catch(() => undefined);
+      } else {
+        node.pause();
+      }
+    }
   }
 
   return (
