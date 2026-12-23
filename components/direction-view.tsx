@@ -7,7 +7,7 @@ import { ScheduleList } from "@/components/schedule-list";
 import { directions, faq, scheduleDoc, site, type DirectionId } from "@/lib/content";
 import { scheduleRows } from "@/lib/schedule-rows";
 
-const faqIds = ["pro", "age3", "health", "first", "where", "signup"];
+const faqIds = ["pro", "age3", "first", "where", "signup"];
 
 const scheduleKey: Record<DirectionId, string> = {
   wushu: "wushu",

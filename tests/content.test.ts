@@ -108,7 +108,18 @@ test("prices, contacts and required blocks match the brief", () => {
       ["Не вытащить из телефона", "В зале телефон не нужен. Ребёнок занят вместе с группой своего возраста."],
     ],
   );
-  assert.ok(faq.items.length >= 8);
+  assert.deepEqual(
+    faq.items.map((item: { question: string }) => item.question),
+    [
+      "Это профессиональный спорт?",
+      "Ребёнку 3 года. Не рано?",
+      "Что взять на первое занятие?",
+      "Можно ли родителям смотреть тренировку?",
+      "Где проходят занятия?",
+      "Как записаться?",
+      "Можно ли ходить и на ушу, и на акробатику?",
+    ],
+  );
   assert.deepEqual(
     videos.items.map((item: { title: string }) => item.title),
     [
