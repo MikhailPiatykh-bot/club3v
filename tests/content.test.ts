@@ -167,6 +167,10 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.equal(wushuTournaments?.src, "/video/wushu-tournaments-sound.mp4");
   assert.equal(wushuTournaments?.poster, "/video/wushu-tournaments.jpg");
   assert.equal(wushuTournaments?.duration, "2:55");
+  const summerCamp = videos.items.find((item: { id: string }) => item.id === "summer-camp");
+  assert.equal(summerCamp?.src, "/video/summer-camp.mp4");
+  assert.equal(summerCamp?.poster, "/video/summer-camp.jpg");
+  assert.equal(summerCamp?.duration, "1:31");
   const winterCamp = videos.items.find((item: { id: string }) => item.id === "winter-camp");
   assert.equal(winterCamp?.src, "/video/winter-camp.mp4");
   assert.equal(winterCamp?.poster, "/video/winter-camp.jpg");
@@ -176,6 +180,7 @@ test("prices, contacts and required blocks match the brief", () => {
     "/video/break-training-sound.mp4",
     "/video/acro-tournaments-sound.mp4",
     "/video/wushu-tournaments-sound.mp4",
+    "/video/summer-camp.mp4",
     "/video/winter-camp.mp4",
   ]) {
     const file = readFileSync(join(root, "public", src));
