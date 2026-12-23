@@ -46,9 +46,9 @@
       "id": "wushu-tournaments",
       "title": "Турниры по ушу",
       "caption": "Выезд на турнир по ушу",
-      "duration": null,
-      "src": "",
-      "poster": null
+      "duration": "2:55",
+      "src": "/video/wushu-tournaments.mp4",
+      "poster": "/video/wushu-tournaments.jpg"
     },
     {
       "id": "summer-camp",
