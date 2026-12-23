@@ -31,7 +31,7 @@
       "title": "Тренировки по брейкдансу",
       "caption": "Занятие по брейкдансу в зале",
       "duration": "0:59",
-      "src": "/video/break-training.mp4",
+      "src": "/video/break-training-sound.mp4",
       "poster": "/video/break-training.jpg"
     },
     {
@@ -47,7 +47,7 @@
       "title": "Турниры по ушу",
       "caption": "Выезд на турнир по ушу",
       "duration": "2:55",
-      "src": "/video/wushu-tournaments.mp4",
+      "src": "/video/wushu-tournaments-sound.mp4",
       "poster": "/video/wushu-tournaments.jpg"
     },
     {

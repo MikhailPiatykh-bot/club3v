@@ -156,7 +156,7 @@ test("prices, contacts and required blocks match the brief", () => {
   const group3Video = videos.items.find((item: { id: string }) => item.id === "group3");
   assert.equal(group3Video?.src, "/video/group3-training.mp4");
   const breakVideo = videos.items.find((item: { id: string }) => item.id === "break-training");
-  assert.equal(breakVideo?.src, "/video/break-training.mp4");
+  assert.equal(breakVideo?.src, "/video/break-training-sound.mp4");
   assert.equal(breakVideo?.poster, "/video/break-training.jpg");
   assert.equal(breakVideo?.duration, "0:59");
   const acroTournaments = videos.items.find((item: { id: string }) => item.id === "acro-tournaments");
@@ -164,13 +164,22 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.equal(acroTournaments?.poster, "/video/acro-tournaments.jpg");
   assert.equal(acroTournaments?.duration, "0:35");
   const wushuTournaments = videos.items.find((item: { id: string }) => item.id === "wushu-tournaments");
-  assert.equal(wushuTournaments?.src, "/video/wushu-tournaments.mp4");
+  assert.equal(wushuTournaments?.src, "/video/wushu-tournaments-sound.mp4");
   assert.equal(wushuTournaments?.poster, "/video/wushu-tournaments.jpg");
   assert.equal(wushuTournaments?.duration, "2:55");
   const winterCamp = videos.items.find((item: { id: string }) => item.id === "winter-camp");
   assert.equal(winterCamp?.src, "/video/winter-camp.mp4");
   assert.equal(winterCamp?.poster, "/video/winter-camp.jpg");
   assert.equal(winterCamp?.duration, "1:23");
+  for (const src of [
+    "/video/group3-training.mp4",
+    "/video/break-training-sound.mp4",
+    "/video/wushu-tournaments-sound.mp4",
+    "/video/winter-camp.mp4",
+  ]) {
+    const file = readFileSync(join(root, "public", src));
+    assert.equal(file.includes(Buffer.from("mp4a")), true, src);
+  }
   assert.equal(reviews.yandex.score, 5);
   assert.equal(reviews.yandex.scoreLabel, "5,0");
   assert.equal(reviews.yandex.ratingCount, 70);
