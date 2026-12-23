@@ -70,10 +70,10 @@
   "founder": {
     "name": "Михаил Александрович",
     "role": "Основатель и тренер старшей группы",
-    "photo": "/photos/coach-pyatykh.jpg",
+    "photo": "/photos/coach-pyatykh-cup.jpg",
     "photoAlt": "Михаил Александрович, основатель клуба Veni Vidi Vici",
-    "width": 1400,
-    "height": 2100,
+    "width": 1024,
+    "height": 576,
     "regalia": [],
     "quote": null
   },

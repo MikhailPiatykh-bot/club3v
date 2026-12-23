@@ -27,7 +27,7 @@ export default function CoachesPage() {
           </p>
         </div>
       </header>
-      <section className="mx-auto grid w-full max-w-6xl items-center gap-6 px-4 py-10 md:grid-cols-[16rem_1fr]">
+      <section className="mx-auto grid w-full max-w-6xl items-center gap-6 px-4 py-10 md:grid-cols-[minmax(0,28rem)_1fr]">
         <PhotoSlot
           src={site.founder.photo}
           alt={site.founder.photoAlt}
