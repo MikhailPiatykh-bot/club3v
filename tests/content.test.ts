@@ -53,10 +53,10 @@ test("schedule and coaches point at real groups", () => {
   }
   const founder = coaches.items.find((item: { id: string }) => item.id === "founder");
   const site = readJson("../content/site.json");
-  assert.equal(founder.photo, "/photos/coach-pyatykh.jpg");
+  assert.equal(founder.photo, "/photos/coach-pyatykh-cup.jpg");
   assert.equal(founder.width, 1024);
   assert.equal(founder.height, 576);
-  assert.equal(site.founder.photo, "/photos/coach-pyatykh.jpg");
+  assert.equal(site.founder.photo, "/photos/coach-pyatykh-cup.jpg");
   assert.equal(site.founder.width, 1024);
   assert.equal(site.founder.height, 576);
 });
