@@ -160,7 +160,7 @@ test("prices, contacts and required blocks match the brief", () => {
   assert.equal(breakVideo?.poster, "/video/break-training.jpg");
   assert.equal(breakVideo?.duration, "0:59");
   const acroTournaments = videos.items.find((item: { id: string }) => item.id === "acro-tournaments");
-  assert.equal(acroTournaments?.src, "/video/acro-tournaments.mp4");
+  assert.equal(acroTournaments?.src, "/video/acro-tournaments-sound.mp4");
   assert.equal(acroTournaments?.poster, "/video/acro-tournaments.jpg");
   assert.equal(acroTournaments?.duration, "0:35");
   const wushuTournaments = videos.items.find((item: { id: string }) => item.id === "wushu-tournaments");
@@ -174,6 +174,7 @@ test("prices, contacts and required blocks match the brief", () => {
   for (const src of [
     "/video/group3-training.mp4",
     "/video/break-training-sound.mp4",
+    "/video/acro-tournaments-sound.mp4",
     "/video/wushu-tournaments-sound.mp4",
     "/video/winter-camp.mp4",
   ]) {
