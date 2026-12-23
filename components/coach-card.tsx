@@ -11,7 +11,7 @@ export function CoachCard({ coach }: { coach: Coach }) {
 
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-card">
-      <PhotoSlot src={coach.photo} alt={coach.name} width={coach.width} height={coach.height} className="rounded-none" />
+      <PhotoSlot src={coach.photo} alt={coach.name} width={coach.width} height={coach.height} unoptimized className="rounded-none" />
       <div className="flex flex-1 flex-col p-4">
         {coach.placeholder && <DraftMark>Данные клуба</DraftMark>}
         <h3 className="mt-2 font-display text-2xl">{coach.name}</h3>

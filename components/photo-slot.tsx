@@ -8,6 +8,7 @@ export function PhotoSlot({
   label = "Фото добавит клуб",
   className = "",
   priority = false,
+  unoptimized = false,
 }: {
   src: string | null;
   alt: string;
@@ -16,6 +17,7 @@ export function PhotoSlot({
   label?: string;
   className?: string;
   priority?: boolean;
+  unoptimized?: boolean;
 }) {
   if (!src) {
     return (
@@ -35,7 +37,8 @@ export function PhotoSlot({
       width={width}
       height={height}
       priority={priority}
-      sizes="(min-width: 1024px) 480px, 100vw"
+      unoptimized={unoptimized}
+      sizes="(min-width: 1024px) 960px, 100vw"
       className={`h-auto w-full object-cover ${className}`}
     />
   );
