@@ -56,10 +56,16 @@ test("schedule and coaches point at real groups", () => {
     home.map((coach: { name: string }) => coach.name),
     ["Михаил Александрович", "Ольга Владимировна", "Алексей Юрьевич", "Виктория Сергеевна"],
   );
-  assert.match(home[0].about, /2015/);
-  assert.match(home[1].about, /акробатик/);
-  assert.match(home[2].about, /брейкданс/);
-  assert.match(home[3].about, /мастер спорта/);
+  assert.equal(home[0].fullName, "Михаил Александрович Пятых");
+  assert.equal(home[1].fullName, "Ольга Владимировна Поветкина");
+  assert.equal(home[2].fullName, "Алексей Юрьевич Габдрафиков");
+  assert.equal(home[3].fullName, "Виктория Сергеевна Нестерова");
+  assert.equal(home[0].facts.includes("2 дуань ушу"), true);
+  assert.equal(home[1].facts.includes("Чемпионка России 2004 года"), true);
+  assert.equal(home[2].facts.some((fact: string) => fact.includes("World bboy classic 2017")), true);
+  assert.equal(home[3].facts.includes("Чемпионка России"), true);
+  assert.equal(JSON.stringify(home).includes("Вершинина"), false);
+  assert.equal(JSON.stringify(home).includes("Коптево"), false);
   assert.equal(
     coaches.items.filter((coach: { placeholder: boolean }) => coach.placeholder).every((coach: { about: string }) => coach.about === ""),
     true,

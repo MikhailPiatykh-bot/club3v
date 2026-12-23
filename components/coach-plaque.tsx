@@ -2,7 +2,17 @@
 
 import { useId, useState } from "react";
 
-export function CoachPlaque({ about, lines = [] }: { about: string; lines?: string[] }) {
+export function CoachPlaque({
+  about,
+  fullName,
+  facts = [],
+  lines = [],
+}: {
+  about: string;
+  fullName?: string;
+  facts?: string[];
+  lines?: string[];
+}) {
   const [open, setOpen] = useState(false);
   const panelId = useId();
   if (!about) return null;
@@ -20,7 +30,15 @@ export function CoachPlaque({ about, lines = [] }: { about: string; lines?: stri
         <span aria-hidden="true">{open ? "–" : "+"}</span>
       </button>
       <div id={panelId} hidden={!open} className="border-t-[2.5px] border-ink p-3 text-sm leading-relaxed">
-        <p>{about}</p>
+        {fullName ? <p className="font-black">{fullName}</p> : null}
+        <p className={fullName ? "mt-1" : undefined}>{about}</p>
+        {facts.length ? (
+          <ul className="mt-2 list-disc space-y-1 pl-4">
+            {facts.map((fact) => (
+              <li key={fact}>{fact}</li>
+            ))}
+          </ul>
+        ) : null}
         {lines.length ? (
           <ul className="mt-2 space-y-1">
             {lines.map((line) => (

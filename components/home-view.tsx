@@ -349,6 +349,8 @@ export function HomeView() {
                 {coach.title ? <p className="mt-1 text-sm">{coach.title}</p> : null}
                 <CoachPlaque
                   about={coach.about}
+                  fullName={coach.fullName}
+                  facts={coach.facts}
                   lines={[
                     ...groups.map((group) => `${directionLabel(group.direction)} · ${group.name}, ${group.ages}`),
                     `${coach.days}, ${coach.time}`,
