@@ -11,6 +11,7 @@ export function ScheduleList({ rows }: { rows: ScheduleRow[] }) {
           </span>
           <span className="text-sm text-ink-soft">
             {row.days}, {row.time}
+            {row.note ? `. ${row.note}` : ""}
           </span>
         </li>
       ))}

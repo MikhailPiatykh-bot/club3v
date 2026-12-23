@@ -96,7 +96,7 @@ export function HomeMap({ widgetUrl }: { widgetUrl: string }) {
   );
 }
 
-const videoLabels = ["тренировка ушу", "акробатика", "соревнования", "лагерь", "сборы в Китае"];
+const videoLabels = ["тренировка ушу", "акробатика", "соревнования", "спортивные сборы", "сборы в Китае"];
 
 export function HomeVideos({ items }: { items: { id: string; title: string; src: string }[] }) {
   const [active, setActive] = useState<string | null>(null);
